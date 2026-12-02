@@ -7,7 +7,7 @@
       "doi": "10.1021/acssynbio.6c00404",
       "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries",
       "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">87.</span>&nbsp;Olivas, M.B.*, Almhjell, P.J.*, Petersen, L.K., Shanahan, J.D., <strong>Fordyce, P.M.</strong>",
-      "venue": "ACS synthetic biology",
+      "venue": "ACS Synthetic Biology",
       "year": 2026,
       "type": "article",
       "links": [
@@ -127,6 +127,10 @@
         {
           "label": "web",
           "url": "https://doi.org/10.1016/bs.mie.2026.09.054"
+        },
+        {
+          "label": "PDF",
+          "url": "https://raw.githubusercontent.com/FordyceLab/fordycelab-pubs/main/pdfs/Lee2026-Droplet-array-microfluidic-enzyme-kineti.pdf"
         }
       ],
       "pin": false,
