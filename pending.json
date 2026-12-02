@@ -106,6 +106,24 @@
     "author_notes": [],
     "first_author": "Lee",
     "seen_first": "2026-11-19",
-    "status": "awaiting your decision"
+    "status": "website: published",
+    "pdf_expected": "Lee2026-Droplet-array-microfluidic-enzyme-kineti.pdf",
+    "preprint_pdf_expected": "Lee2026-Droplet-array-microfluidic-enzyme-kineti-preprint.pdf",
+    "pdf_status": "waiting for the published PDF - upload it here",
+    "website_status": "published",
+    "website_entry_id": "10.1016/bs.mie.2026.09.054",
+    "website_links": [
+      {
+        "label": "web",
+        "url": "https://doi.org/10.1016/bs.mie.2026.09.054",
+        "ok": true,
+        "code": 200,
+        "note": ""
+      }
+    ],
+    "website_notes": [
+      "waiting for the published PDF - upload it here"
+    ],
+    "website_ts": "Wed Dec 2, 12:22 PM"
   }
 ]
