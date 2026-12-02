@@ -308,6 +308,50 @@
     "author_notes": [],
     "first_author": "Olivas",
     "seen_first": "2026-12-02",
-    "status": "awaiting your decision"
+    "status": "website: published; portal: skipped",
+    "pdf_expected": "Olivas2026-uSort-M-Scalable-Isolation-of-User-Defi.pdf",
+    "preprint_pdf_expected": "Olivas2026-uSort-M-Scalable-Isolation-of-User-Defi-preprint.pdf",
+    "pdf_publisher_url": "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.6c00404",
+    "pdf_status": "the PDF button points at the publisher's PDF (may need a subscription); upload your copy to host it here",
+    "preprint_pdf_hosted": "https://www.fordycelab.com/s/20260112699065v2full.pdf",
+    "website_status": "published",
+    "website_entry_id": "10.1021/acssynbio.6c00404",
+    "website_links": [
+      {
+        "label": "web",
+        "url": "https://doi.org/10.1021/acssynbio.6c00404",
+        "ok": true,
+        "code": 403,
+        "note": "publisher blocks scripts (HTTP 403) - link kept, spot-check in a browser"
+      },
+      {
+        "label": "PDF",
+        "url": "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.6c00404",
+        "ok": true,
+        "code": 403,
+        "note": "publisher blocks scripts (HTTP 403) - link kept, spot-check in a browser"
+      },
+      {
+        "label": "bioRxiv",
+        "url": "https://doi.org/10.64898/2026.01.12.699065",
+        "ok": true,
+        "code": 429,
+        "note": "publisher blocks scripts (HTTP 429) - link kept, spot-check in a browser"
+      },
+      {
+        "label": "bioRxiv PDF",
+        "url": "https://www.fordycelab.com/s/20260112699065v2full.pdf",
+        "ok": true,
+        "code": 200,
+        "note": ""
+      }
+    ],
+    "website_notes": [
+      "the PDF button points at the publisher's PDF (may need a subscription); upload your copy to host it here",
+      "preprint PDF: using the copy already on the site",
+      "unverifiable (bot-blocked) links: web, PDF, bioRxiv"
+    ],
+    "website_ts": "Wed Dec 2, 1:46 PM",
+    "portal_status": "skipped"
   }
 ]
