@@ -1,7 +1,24 @@
 {
-  "updated": "2026-10-20",
-  "count": 84,
+  "updated": "2026-12-02",
+  "count": 85,
   "publications": [
+    {
+      "id": "https://doi.org/10.20944/preprints202608.0213.v2",
+      "doi": "10.20944/preprints202608.0213.v2",
+      "title": "Agentic Laboratories of the Future: Towards World Models for Scientific Discovery",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">85.</span>&nbsp;Kelsey, F., Lyu, L., Li, S., Huang, S., Wu, K., Xu, S., Zheng, J., Liu, X., Liu, S., Dickerson, J., Wu, M., Barbone, G., Liu, Y., Fan, L., Zhu, Y., Davis, M., Jiang, K., Yang, S., Kuang, X., Luo, Y., Dominici, F., Curtis, C.N., Qiu, X., Abadie, A., Uhler, C., Tang, M.X., Wu, J.C., Li, J., Toettcher, J., Avalos, J.L., Rojansky, R., Zhao, H., Ioannidis, J.P.A., Rand, B.P., Lundberg, E.K., Rosen, A.S., Liu, Z., Kelley, S., Xiong, C., Engelhardt, B.E., Montine, T.J., Theodoris, C.V., Pollard, K.S., Li, F., Zhang, X., Peng, T., Basov, D., Qian, X., Xing, E., Yazdani, A., Leskovec, J., Shah, N.H., Ba, J., Cohen, D.J., Conway, J., Kang, Y., Adams, R.P., Wu, C., Atkinson, J., Mao, X., Carter, E., Zheng, C., Wang, A., Kim, C., Wen, Y., Su, Y., Sangha, H., Hong, E., Choi, A., Raina, R., Goodarzi, H., <strong>Fordyce, P.M.</strong>, Steinmetz, L., Liu, J., Yang, E., Satpathy, A.T., Chang, H.Y., Shipman, S., Yin, X., Musen, M.A., Bao, Z., Perona, P., Wu, S., Brangwynne, C.P., Le Cong, &amp; MengDi, W.",
+      "venue": "Preprints.org",
+      "year": 2026,
+      "type": "preprint",
+      "links": [
+        {
+          "label": "web",
+          "url": "https://doi.org/10.20944/preprints202608.0213.v2"
+        }
+      ],
+      "pin": false,
+      "num": 85
+    },
     {
       "id": "https://doi.org/10.1177/15578666261491603",
       "doi": "10.1177/15578666261491603",

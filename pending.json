@@ -1,99 +1,23 @@
 [
   {
-    "id": "10.17605/osf.io/cfsdg",
-    "doi": "10.17605/osf.io/cfsdg",
-    "openalex_id": "W7221362862",
-    "title": "Engineering the mechanosensitivity of single DNA molecules via sequence-multiplexed force spectroscopy",
-    "year": 2026,
-    "date": "2026-10-09",
-    "type": "preprint",
-    "venue": "OSF Preprints",
-    "authors": [
-      {
-        "name": "Matthew DeJong",
-        "corresponding": false,
-        "openalex_id": "A5150161151"
-      },
-      {
-        "name": "Polly Morrell Fordyce",
-        "corresponding": false,
-        "openalex_id": "A5085863617"
-      },
-      {
-        "name": "Alexander R. Dunn",
-        "corresponding": false,
-        "openalex_id": "A5057324568"
-      }
-    ],
-    "web_url": "https://doi.org/10.17605/osf.io/cfsdg",
-    "pdf_url": "",
-    "preprint": null,
-    "data_links": [
-      {
-        "label": "OSF data",
-        "url": "https://osf.io/cfsdg",
-        "source": "OSF Preprints (OSF Preprints)"
-      },
-      {
-        "label": "OSF data",
-        "url": "https://doi.org/10.17605/osf.io/cfsdg",
-        "source": "Open Science Framework"
-      }
-    ],
-    "sources": [
-      "OpenAlex"
-    ],
-    "verified": true,
-    "license": "",
-    "pdf_candidates": [],
-    "skip": false,
-    "portal_existing_keys": [],
-    "authors_html": "DeJong, M., <strong>Fordyce, P.M.</strong>, &amp; Dunn, A.R.",
-    "author_notes": [],
-    "first_author": "DeJong",
-    "seen_first": "2026-10-14",
-    "status": "duplicate of an existing entry - links merged; proposal failed: the Anthropic API key has no credit left (console.anthropic.com -> Billing). Add credit, then retry.",
-    "pdf_expected": "DeJong2026-Engineering-the-mechanosensitivity-of-si.pdf",
-    "preprint_pdf_expected": "DeJong2026-Engineering-the-mechanosensitivity-of-si-preprint.pdf",
-    "website_status": "published",
-    "website_entry_id": "10.64898/2026.02.24.707783",
-    "website_links": [
-      {
-        "label": "web",
-        "url": "https://doi.org/10.17605/osf.io/cfsdg",
-        "ok": true,
-        "code": 200,
-        "note": ""
-      },
-      {
-        "label": "OSF data",
-        "url": "https://osf.io/cfsdg",
-        "ok": true,
-        "code": 200,
-        "note": ""
-      }
-    ],
-    "website_notes": [],
-    "website_ts": "Tue Oct 20, 4:39 PM",
-    "portal_status": "proposal failed: the Anthropic API key has no credit left (console.anthropic.com -> Billing). Add credit, then retry.",
-    "portal_started": "Tue Oct 20, 4:39 PM",
-    "merge_into": "10.64898/2026.02.24.707783",
-    "duplicate_of": "10.64898/2026.02.24.707783"
-  },
-  {
-    "id": "W7167300566",
-    "doi": "",
-    "openalex_id": "W7167300566",
+    "id": "10.1371/journal.pone.0362111",
+    "doi": "10.1371/journal.pone.0362111",
+    "openalex_id": "W7160024986",
     "title": "Simple and multiplexed tracking of bacterial growth in double emulsion droplets",
     "year": 2026,
-    "date": "2026-07-01",
-    "type": "preprint",
-    "venue": "OSF Preprints",
+    "date": "2026-11-04",
+    "type": "article",
+    "venue": "PLoS ONE",
     "authors": [
       {
         "name": "Sebastian Somolinos Cedeno",
-        "corresponding": false,
+        "corresponding": true,
         "openalex_id": "A5135242440"
+      },
+      {
+        "name": "Samuel Thompson",
+        "corresponding": false,
+        "openalex_id": "A5080200934"
       },
       {
         "name": "Polly Morrell Fordyce",
@@ -104,54 +28,84 @@
         "name": "Drew Endy",
         "corresponding": false,
         "openalex_id": "A5047829117"
+      }
+    ],
+    "web_url": "https://doi.org/10.1371/journal.pone.0362111",
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362111&type=printable",
+    "preprint": {
+      "doi": "10.64898/2026.05.01.722333",
+      "web": "https://doi.org/10.64898/2026.05.01.722333",
+      "pdf": "https://www.fordycelab.com/s/20260501722333v1full.pdf",
+      "venue": "bioRxiv"
+    },
+    "data_links": [],
+    "sources": [
+      "Google Scholar alert",
+      "OpenAlex"
+    ],
+    "verified": true,
+    "license": "cc-by",
+    "pdf_candidates": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362111&type=printable",
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362111&type=printable",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734601/pdf/pone.0362111.pdf"
+    ],
+    "skip": false,
+    "merge_into": "10.64898/2026.05.01.722333",
+    "merge_note": "The bioRxiv version is already on the site (Somolinos Cedeño, 2026). Approving merges both into ONE entry with links to both.",
+    "portal_existing_keys": [],
+    "authors_html": "Cedeno, S.S., Thompson, S., <strong>Fordyce, P.M.</strong>, &amp; Endy, D.",
+    "author_notes": [],
+    "first_author": "Cedeno",
+    "seen_first": "2026-11-19",
+    "status": "awaiting your decision"
+  },
+  {
+    "id": "10.1016/bs.mie.2026.09.054",
+    "doi": "10.1016/bs.mie.2026.09.054",
+    "openalex_id": "W7224582081",
+    "title": "Droplet array microfluidic enzyme kinetics (DA-MEK): On-slide expression, purification, and turnover",
+    "year": 2026,
+    "date": "2026-01-01",
+    "type": "article",
+    "venue": "Methods in enzymology on CD-ROM/Methods in enzymology",
+    "authors": [
+      {
+        "name": "Byungjin Lee",
+        "corresponding": false,
+        "openalex_id": "A5160137460"
       },
       {
-        "name": "Samuel Thompson",
+        "name": "Fanny Sunden",
         "corresponding": false,
-        "openalex_id": "A5080200934"
+        "openalex_id": "A5040453488"
+      },
+      {
+        "name": "Polly Morrell Fordyce",
+        "corresponding": true,
+        "openalex_id": "A5085863617"
       }
     ],
-    "web_url": "https://osf.io/3nkyw",
+    "web_url": "https://doi.org/10.1016/bs.mie.2026.09.054",
     "pdf_url": "",
     "preprint": null,
-    "data_links": [
-      {
-        "label": "OSF data",
-        "url": "https://osf.io/3nkyw",
-        "source": "OSF Preprints (OSF Preprints)"
-      }
-    ],
+    "data_links": [],
     "sources": [
-      "OpenAlex"
+      "OpenAlex",
+      "PubMed"
     ],
     "verified": true,
     "license": "",
     "pdf_candidates": [],
     "skip": false,
-    "portal_existing_keys": [],
-    "authors_html": "Cedeno, S.S., <strong>Fordyce, P.M.</strong>, Endy, D., &amp; Thompson, S.",
-    "author_notes": [],
-    "first_author": "Cedeno",
-    "seen_first": "2026-10-14",
-    "status": "duplicate of an existing entry - links merged; proposal failed: the Anthropic API key has no credit left (console.anthropic.com -> Billing). Add credit, then retry.",
-    "pdf_expected": "Cedeno2026-Simple-and-multiplexed-tracking-of-bacte.pdf",
-    "preprint_pdf_expected": "Cedeno2026-Simple-and-multiplexed-tracking-of-bacte-preprint.pdf",
-    "website_status": "published",
-    "website_entry_id": "10.64898/2026.05.01.722333",
-    "website_links": [
-      {
-        "label": "web",
-        "url": "https://osf.io/3nkyw",
-        "ok": true,
-        "code": 200,
-        "note": ""
-      }
+    "portal_existing_keys": [
+      "Lee2025_AnalChem",
+      "Lee2026_bioRxiv_SHP2"
     ],
-    "website_notes": [],
-    "website_ts": "Tue Oct 20, 4:40 PM",
-    "portal_status": "proposal failed: the Anthropic API key has no credit left (console.anthropic.com -> Billing). Add credit, then retry.",
-    "portal_started": "Tue Oct 20, 4:40 PM",
-    "merge_into": "10.64898/2026.05.01.722333",
-    "duplicate_of": "10.64898/2026.05.01.722333"
+    "authors_html": "Lee, B., Sunden, F., &amp; <strong>Fordyce, P.M.</strong>",
+    "author_notes": [],
+    "first_author": "Lee",
+    "seen_first": "2026-11-19",
+    "status": "awaiting your decision"
   }
 ]
