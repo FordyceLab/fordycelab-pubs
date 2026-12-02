@@ -43,6 +43,10 @@
         {
           "label": "web",
           "url": "https://doi.org/10.64898/2026.11.20.768217"
+        },
+        {
+          "label": "PDF",
+          "url": "https://raw.githubusercontent.com/FordyceLab/fordycelab-pubs/main/pdfs/Hayes2026-Intrinsically-disordered-regions-within-preprint.pdf"
         }
       ],
       "pin": false,
