@@ -254,7 +254,7 @@
       "unverifiable (bot-blocked) links: bioRxiv"
     ],
     "website_ts": "Wed Dec 2, 1:42 PM",
-    "portal_status": "downloading the data repository and drafting a proposal (usually 5-20 min)",
+    "portal_status": "Claude is reading 1 files and drafting the proposal...",
     "portal_started": "Wed Dec 2, 1:42 PM"
   },
   {
@@ -329,7 +329,27 @@
     "author_notes": [],
     "first_author": "Hayes",
     "seen_first": "2026-12-02",
-    "status": "awaiting your decision"
+    "status": "website: published; portal: skipped",
+    "pdf_expected": "Hayes2026-Intrinsically-disordered-regions-within.pdf",
+    "preprint_pdf_expected": "Hayes2026-Intrinsically-disordered-regions-within-preprint.pdf",
+    "preprint_pdf_status": "could not fetch the preprint PDF - upload it here (expected name Hayes2026-Intrinsically-disordered-regions-within-preprint.pdf)",
+    "website_status": "published",
+    "website_entry_id": "10.64898/2026.11.20.768217",
+    "website_links": [
+      {
+        "label": "web",
+        "url": "https://doi.org/10.64898/2026.11.20.768217",
+        "ok": true,
+        "code": 429,
+        "note": "publisher blocks scripts (HTTP 429) - link kept, spot-check in a browser"
+      }
+    ],
+    "website_notes": [
+      "could not fetch the preprint PDF - upload it here (expected name Hayes2026-Intrinsically-disordered-regions-within-preprint.pdf)",
+      "unverifiable (bot-blocked) links: web"
+    ],
+    "website_ts": "Wed Dec 2, 1:44 PM",
+    "portal_status": "skipped"
   },
   {
     "id": "10.1021/acssynbio.6c00404",
