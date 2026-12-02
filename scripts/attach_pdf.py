@@ -37,7 +37,8 @@ def site(doi):
             raise SystemExit("not a PDF: %s" % src)
         if published and looks_like_preprint(src):
             print("WARNING: this file carries a preprint stamp; attaching anyway because you supplied it")
-        shutil.copy(src, dest)
+        if src.resolve() != dest.resolve():
+            shutil.copy(src, dest)
         note = "from file"
     else:
         cands = [opt.get("--url")] if opt.get("--url") else []

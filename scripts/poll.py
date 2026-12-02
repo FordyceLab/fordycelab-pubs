@@ -110,6 +110,8 @@ def clean_venue(s):
     s = re.sub(r"\s*\(.*?\)\s*$", "", s or "")   # 'bioRxiv (Cold Spring Harbor Laboratory)' -> 'bioRxiv'
     if "/" in s and "methods in enzymology" in s.lower():
         s = "Methods in Enzymology"               # OpenAlex: 'Methods in enzymology on CD-ROM/Methods in enzymology'
+    if s.strip().lower() == "acs synthetic biology":
+        s = "ACS Synthetic Biology"               # OpenAlex lower-cases it
     return s.strip()
 
 

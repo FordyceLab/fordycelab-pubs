@@ -252,6 +252,11 @@ def same_kind(item, existing):
     (duplicate index / OSF record): keep the entry as is and only add new links."""
     if not existing:
         return False
+    own = {str(x).lower() for x in (item.get("doi"), item.get("id")) if x}
+    if item.get("type") == "manual" and item.get("website_entry_id"):
+        own.add(str(item["website_entry_id"]).lower())
+    if str(existing.get("doi") or "").lower() in own or str(existing.get("id") or "").lower() in own:
+        return False                       # the item's OWN entry (a PDF arrived later): rebuild it with the new links
     k = "preprint" if item.get("type") == "preprint" else "article"
     return existing.get("type") == k
 
