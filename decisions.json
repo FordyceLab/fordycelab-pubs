@@ -139,5 +139,14 @@
     "html_override": null,
     "ts": "2026-12-02T12:22:38.698868",
     "website_applied": "Wed Dec 2, 12:22 PM"
+  },
+  "10.1371/journal.pone.0362111": {
+    "website": true,
+    "portal": true,
+    "repo_url": "https://osf.io/3nkyw",
+    "html_override": null,
+    "ts": "2026-12-02T13:41:37.105004",
+    "website_applied": "Wed Dec 2, 1:41 PM",
+    "portal_started": "Wed Dec 2, 1:41 PM"
   }
 }
