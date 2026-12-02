@@ -64,6 +64,9 @@ def publisher_pdf_urls(item):
         out.append("https://www.science.org/doi/pdf/%s" % doi)
     if doi.startswith("10.1021/"):
         out.append("https://pubs.acs.org/doi/pdf/%s" % doi)
+    if doi.startswith("10.1371/"):
+        out.append("https://journals.plos.org/%s/article/file?id=%s&type=printable" % (
+            {"pone": "plosone", "pgen": "plosgenetics", "pbio": "plosbiology", "pcbi": "ploscompbiol"}.get(suf.split(".")[1] if "." in suf else "", "plosone"), doi))
     if doi.startswith("10.15252/"):
         out.append("https://www.embopress.org/doi/pdf/%s" % doi)
     if doi.startswith("10.7554/"):
@@ -85,15 +88,56 @@ def publisher_pdf_urls(item):
     return out
 
 
-def try_download_pdf(urls, dest):
-    notes = []
+PREPRINT_HOSTS = ("biorxiv.org", "medrxiv.org", "nihpp", "arxiv.org", "ssrn.com", "preprints.org", "researchsquare.com", "chemrxiv.org")
+
+
+def looks_like_preprint(path):
+    """True if the PDF carries a preprint-server stamp (bioRxiv/medRxiv banner etc.)."""
+    text = ""
+    exe = shutil.which("pdftotext") or next((x for x in ("/opt/homebrew/bin/pdftotext", "/usr/local/bin/pdftotext") if os.path.exists(x)), None)
+    if exe:
+        try:
+            text = subprocess.run([exe, "-l", "2", str(path), "-"], capture_output=True, text=True, timeout=60).stdout
+        except Exception:
+            text = ""
+    if not text:                       # no pdftotext: inflate the first streams and look at the raw text
+        import zlib
+        raw = open(path, "rb").read(12 * 1024 * 1024)
+        chunks = [raw[:200000]]
+        for m in re.finditer(rb"stream\r?\n(.*?)endstream", raw, re.S):
+            try:
+                chunks.append(zlib.decompress(m.group(1).rstrip(b"\r\n")))
+            except Exception:
+                continue
+            if sum(len(c) for c in chunks) > 3000000:
+                break
+        text = b" ".join(chunks).decode("latin-1", "ignore")
+    t = re.sub(r"\s+", " ", text.lower())
+    return any(k in t for k in ("biorxiv preprint", "medrxiv preprint", "this version posted", "copyright holder for this preprint",
+                                "not certified by peer review", "preprints.org", "arxiv:"))
+
+
+def try_download_pdf(urls, dest, published=False):
+    """Try candidate URLs until one yields a real PDF. With published=True, preprint-server URLs are
+    skipped and a file that carries a preprint stamp is rejected (the journal version is wanted)."""
+    notes, tried = [], set()
     for u in [x for x in urls if x]:
+        if u in tried:
+            continue
+        tried.add(u)
+        if published and any(h in u.lower() for h in PREPRINT_HOSTS):
+            continue
         try:
             p, ct = download(u, dest)
-            if is_pdf(p):
-                return p, "fetched from %s" % u
-            os.remove(p)
-            notes.append("%s -> not a PDF (%s)" % (u, ct[:40]))
+            if not is_pdf(p):
+                os.remove(p)
+                notes.append("%s -> not a PDF (%s)" % (u, ct[:40]))
+                continue
+            if published and looks_like_preprint(p):
+                os.remove(p)
+                notes.append("%s -> is the preprint, not the journal version" % u)
+                continue
+            return p, "fetched from %s" % u
         except Exception as e:
             notes.append("%s -> %s" % (u, str(e)[:80]))
     return None, "; ".join(notes)[:400]
@@ -155,7 +199,7 @@ def fetch_pdfs(item):
             notes.append("PDF taken from your upload (%s)" % src.name)
         elif kind == "article":
             cands = [item.get("pdf_url")] + item.get("pdf_candidates", []) + publisher_pdf_urls(item)
-            p, note = try_download_pdf(cands, dest)
+            p, note = try_download_pdf(cands, dest, published=True)
             if p:
                 item["pdf_hosted"] = hosted(dest)
                 item.pop("pdf_status", None)

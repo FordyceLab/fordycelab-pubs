@@ -40,7 +40,6 @@
     },
     "data_links": [],
     "sources": [
-      "Google Scholar alert",
       "OpenAlex"
     ],
     "verified": true,
@@ -68,7 +67,7 @@
     "year": 2026,
     "date": "2026-01-01",
     "type": "article",
-    "venue": "Methods in enzymology on CD-ROM/Methods in enzymology",
+    "venue": "Methods in Enzymology",
     "authors": [
       {
         "name": "Byungjin Lee",
@@ -125,5 +124,228 @@
       "waiting for the published PDF - upload it here"
     ],
     "website_ts": "Wed Dec 2, 12:22 PM"
+  },
+  {
+    "id": "10.1038/s41589-026-02354-3",
+    "doi": "10.1038/s41589-026-02354-3",
+    "openalex_id": "W4401898591",
+    "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
+    "year": 2026,
+    "date": "2026-11-30",
+    "type": "article",
+    "venue": "Nature Chemical Biology",
+    "authors": [
+      {
+        "name": "Nicole V. DelRosso",
+        "corresponding": false,
+        "openalex_id": "A5073505116"
+      },
+      {
+        "name": "Peter Suzuki",
+        "corresponding": false,
+        "openalex_id": "A5002963853"
+      },
+      {
+        "name": "Daniel Griffith",
+        "corresponding": false,
+        "openalex_id": "A5106777337"
+      },
+      {
+        "name": "Jeffrey M. Lotthammer",
+        "corresponding": false,
+        "openalex_id": "A5085044876"
+      },
+      {
+        "name": "Borna Novak",
+        "corresponding": false,
+        "openalex_id": "A5043968814"
+      },
+      {
+        "name": "Selin Kocalar",
+        "corresponding": false,
+        "openalex_id": "A5093323857"
+      },
+      {
+        "name": "Maya U. Sheth",
+        "corresponding": false,
+        "openalex_id": "A5021221047"
+      },
+      {
+        "name": "Lillian Brixi",
+        "corresponding": false,
+        "openalex_id": "A5124064718"
+      },
+      {
+        "name": "Alex S. Holehouse",
+        "corresponding": false,
+        "openalex_id": "A5054483983"
+      },
+      {
+        "name": "Lacramioara Bintu",
+        "corresponding": true,
+        "openalex_id": "A5076007108"
+      },
+      {
+        "name": "Polly Morrell Fordyce",
+        "corresponding": true,
+        "openalex_id": "A5085863617"
+      }
+    ],
+    "web_url": "https://doi.org/10.1038/s41589-026-02354-3",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370418/pdf/",
+    "preprint": {
+      "doi": "10.1101/2024.08.19.608698",
+      "web": "https://doi.org/10.1101/2024.08.19.608698",
+      "pdf": "https://www.fordycelab.com/s/20240819608698v1full.pdf",
+      "venue": "bioRxiv"
+    },
+    "data_links": [],
+    "sources": [
+      "OpenAlex",
+      "PubMed"
+    ],
+    "verified": true,
+    "license": "cc-by-nc-nd",
+    "pdf_candidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370418/pdf/"
+    ],
+    "skip": false,
+    "merge_into": "10.1101/2024.08.19.608698",
+    "merge_note": "The bioRxiv version is already on the site (DelRosso, 2024). Approving merges both into ONE entry with links to both.",
+    "portal_existing_keys": [],
+    "authors_html": "DelRosso, N.V., Suzuki, P., Griffith, D., Lotthammer, J.M., Novak, B., Kocalar, S., Sheth, M.U., Brixi, L., Holehouse, A.S., Bintu, L.‡, &amp; <strong>Fordyce, P.M.</strong>‡",
+    "author_notes": [
+      "‡ = co-corresponding"
+    ],
+    "first_author": "DelRosso",
+    "seen_first": "2026-12-02",
+    "status": "awaiting your decision"
+  },
+  {
+    "id": "10.64898/2026.11.20.768217",
+    "doi": "10.64898/2026.11.20.768217",
+    "openalex_id": "W7238832304",
+    "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding",
+    "year": 2026,
+    "date": "2026-11-23",
+    "type": "preprint",
+    "venue": "bioRxiv",
+    "authors": [
+      {
+        "name": "Michael G.B. Hayes",
+        "corresponding": false,
+        "openalex_id": "A5000880078"
+      },
+      {
+        "name": "Ziwei Chen",
+        "corresponding": false,
+        "openalex_id": "A5084782991"
+      },
+      {
+        "name": "Albert A. Lee",
+        "corresponding": false,
+        "openalex_id": "A5002962500"
+      },
+      {
+        "name": "Stephen P. Plassmeyer",
+        "corresponding": false,
+        "openalex_id": "A5017818679"
+      },
+      {
+        "name": "Scott A. Longwell",
+        "corresponding": false,
+        "openalex_id": "A5060885486"
+      },
+      {
+        "name": "Alex S. Holehouse",
+        "corresponding": false,
+        "openalex_id": "A5054483983"
+      },
+      {
+        "name": "Anshul Bharat Kundaje",
+        "corresponding": false,
+        "openalex_id": "A5083952534"
+      },
+      {
+        "name": "Polly Morrell Fordyce",
+        "corresponding": false,
+        "openalex_id": "A5085863617"
+      }
+    ],
+    "web_url": "https://doi.org/10.64898/2026.11.20.768217",
+    "pdf_url": "",
+    "preprint": null,
+    "data_links": [],
+    "sources": [
+      "OpenAlex"
+    ],
+    "verified": true,
+    "license": "cc-by-nc",
+    "pdf_candidates": [],
+    "preprint_self": {
+      "doi": "10.64898/2026.11.20.768217",
+      "web": "https://doi.org/10.64898/2026.11.20.768217",
+      "pdf": ""
+    },
+    "skip": false,
+    "portal_existing_keys": [],
+    "authors_html": "Hayes, M.G.B., Chen, Z., Lee, A.A., Plassmeyer, S.P., Longwell, S.A., Holehouse, A.S., Kundaje, A.B., &amp; <strong>Fordyce, P.M.</strong>",
+    "author_notes": [],
+    "first_author": "Hayes",
+    "seen_first": "2026-12-02",
+    "status": "awaiting your decision"
+  },
+  {
+    "id": "10.1021/acssynbio.6c00404",
+    "doi": "10.1021/acssynbio.6c00404",
+    "pmid": "43122655",
+    "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries",
+    "year": 2026,
+    "date": "",
+    "type": "article",
+    "venue": "ACS synthetic biology",
+    "authors": [
+      {
+        "name": "M B Olivas",
+        "corresponding": false
+      },
+      {
+        "name": "P J Almhjell",
+        "corresponding": false
+      },
+      {
+        "name": "L K Brixi",
+        "corresponding": false
+      },
+      {
+        "name": "J D Shanahan",
+        "corresponding": false
+      },
+      {
+        "name": "P M Fordyce",
+        "corresponding": false
+      }
+    ],
+    "web_url": "https://doi.org/10.1021/acssynbio.6c00404",
+    "pdf_url": "",
+    "preprint": {
+      "doi": "10.64898/2026.01.12.699065",
+      "venue": "bioRxiv",
+      "pdf": "https://www.fordycelab.com/s/20260112699065v2full.pdf",
+      "web": "https://doi.org/10.64898/2026.01.12.699065"
+    },
+    "data_links": [],
+    "sources": [
+      "PubMed"
+    ],
+    "verified": true,
+    "merge_into": "10.64898/2026.01.12.699065",
+    "merge_note": "The bioRxiv version is already on the site (Olivas, 2026). Approving merges both into ONE entry with links to both.",
+    "portal_existing_keys": [],
+    "authors_html": "Olivas, M.B., Almhjell, P.J., Brixi, L.K., Shanahan, J.D., &amp; <strong>Fordyce, P.M.</strong>",
+    "author_notes": [],
+    "first_author": "Olivas",
+    "seen_first": "2026-12-02",
+    "status": "awaiting your decision"
   }
 ]

@@ -90,7 +90,7 @@ def cand_from_openalex(w):
             if "nihpp" in pdf:   # PMC copy of the *preprint*, not the published version
                 continue
             pdfs.append(pdf)
-    if oa.get("pdf_url") and "nihpp" not in oa["pdf_url"]:
+    if oa.get("pdf_url") and "nihpp" not in oa["pdf_url"] and (pre or not any(k in oa["pdf_url"].lower() for k in PREPRINT_SOURCES)):
         pdfs.insert(0, oa["pdf_url"])
     c["pdf_url"] = pdfs[0] if pdfs else ""
     c["pdf_candidates"] = pdfs
@@ -108,6 +108,8 @@ def cand_from_openalex(w):
 
 def clean_venue(s):
     s = re.sub(r"\s*\(.*?\)\s*$", "", s or "")   # 'bioRxiv (Cold Spring Harbor Laboratory)' -> 'bioRxiv'
+    if "/" in s and "methods in enzymology" in s.lower():
+        s = "Methods in Enzymology"               # OpenAlex: 'Methods in enzymology on CD-ROM/Methods in enzymology'
     return s.strip()
 
 
@@ -430,6 +432,9 @@ def main():
                 oc["sources"] = sorted(set(c["sources"]) | {"OpenAlex"})
                 oc["verified"] = oc["verified"] or c["verified"]
                 cands[k] = oc
+    # an enriched record can resolve to a work that is already a candidate (PubMed lists the preprint,
+    # OpenAlex folds it into the published paper): re-key by id so nothing is queued twice
+    cands = merge_cands([list(cands.values())])
 
     pkeys = portal_keys()
     new_items, refreshed = [], 0

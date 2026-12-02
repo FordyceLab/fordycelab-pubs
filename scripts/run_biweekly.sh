@@ -15,7 +15,7 @@ if [[ "$1" != "--force" && -f "$STAMP" ]]; then
   fi
 fi
 cd "$R" || exit 1
-git pull -q --rebase 2>>"$R/logs/run.log" || true
+git pull -q --rebase --autostash 2>>"$R/logs/run.log" || true
 "$P" scripts/poll.py            >> "$R/logs/run.log" 2>&1
 "$P" scripts/publish.py --sweep >> "$R/logs/run.log" 2>&1
 "$P" scripts/notify.py --poll   >> "$R/logs/run.log" 2>&1
