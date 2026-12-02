@@ -107,7 +107,7 @@
       "unverifiable (bot-blocked) links: bioRxiv"
     ],
     "website_ts": "Wed Dec 2, 1:41 PM",
-    "portal_status": "downloading the data repository and drafting a proposal (usually 5-20 min)",
+    "portal_status": "downloading https://osf.io/3nkyw",
     "portal_started": "Wed Dec 2, 1:41 PM"
   },
   {
@@ -204,7 +204,58 @@
     ],
     "first_author": "DelRosso",
     "seen_first": "2026-12-02",
-    "status": "awaiting your decision"
+    "status": "website: published; portal: downloading the data repository and drafting a proposal (usually 5-20 min)",
+    "pdf_expected": "DelRosso2026-High-throughput-affinity-measurements-of.pdf",
+    "preprint_pdf_expected": "DelRosso2026-High-throughput-affinity-measurements-of-preprint.pdf",
+    "pdf_hosted": "https://raw.githubusercontent.com/FordyceLab/fordycelab-pubs/main/pdfs/DelRosso2026-High-throughput-affinity-measurements-of.pdf",
+    "preprint_pdf_hosted": "https://www.fordycelab.com/s/20240819608698v1full.pdf",
+    "website_status": "published",
+    "website_entry_id": "10.1038/s41589-026-02354-3",
+    "website_links": [
+      {
+        "label": "web",
+        "url": "https://doi.org/10.1038/s41589-026-02354-3",
+        "ok": true,
+        "code": 200,
+        "note": ""
+      },
+      {
+        "label": "PDF",
+        "url": "https://raw.githubusercontent.com/FordyceLab/fordycelab-pubs/main/pdfs/DelRosso2026-High-throughput-affinity-measurements-of.pdf",
+        "ok": true,
+        "code": 0,
+        "note": ""
+      },
+      {
+        "label": "bioRxiv",
+        "url": "https://doi.org/10.1101/2024.08.19.608698",
+        "ok": true,
+        "code": 429,
+        "note": "publisher blocks scripts (HTTP 429) - link kept, spot-check in a browser"
+      },
+      {
+        "label": "bioRxiv PDF",
+        "url": "https://www.fordycelab.com/s/20240819608698v1full.pdf",
+        "ok": true,
+        "code": 200,
+        "note": ""
+      },
+      {
+        "label": "data",
+        "url": "https://www.nature.com/articles/s41589-026-02354-3#Sec46",
+        "ok": true,
+        "code": 200,
+        "note": ""
+      }
+    ],
+    "website_notes": [
+      "PDF taken from your upload (s41589-026-02354-3.pdf)",
+      "preprint PDF: using the copy already on the site",
+      "unverifiable (bot-blocked) links: bioRxiv"
+    ],
+    "website_ts": "Wed Dec 2, 1:42 PM",
+    "portal_status": "downloading the data repository and drafting a proposal (usually 5-20 min)",
+    "portal_started": "Wed Dec 2, 1:42 PM"
   },
   {
     "id": "10.64898/2026.11.20.768217",

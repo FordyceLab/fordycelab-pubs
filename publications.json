@@ -3,10 +3,44 @@
   "count": 86,
   "publications": [
     {
+      "id": "https://openalex.org/W4401898591",
+      "doi": "10.1038/s41589-026-02354-3",
+      "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">86.</span>&nbsp;DelRosso, N.*, Suzuki, P.H.*, Griffith, D., Lotthammer, J.M., Novak, B., Kocalar, S., Sheth, M.U., Holehouse, A.S., Bintu, L.‡, & <strong>Fordyce, P.M.</strong>‡",
+      "venue": "Nature Chemical Biology",
+      "year": 2026,
+      "type": "article",
+      "links": [
+        {
+          "label": "web",
+          "url": "https://doi.org/10.1038/s41589-026-02354-3"
+        },
+        {
+          "label": "PDF",
+          "url": "https://raw.githubusercontent.com/FordyceLab/fordycelab-pubs/main/pdfs/DelRosso2026-High-throughput-affinity-measurements-of.pdf"
+        },
+        {
+          "label": "bioRxiv",
+          "url": "https://doi.org/10.1101/2024.08.19.608698"
+        },
+        {
+          "label": "bioRxiv PDF",
+          "url": "https://www.fordycelab.com/s/20240819608698v1full.pdf"
+        },
+        {
+          "label": "data",
+          "url": "https://www.nature.com/articles/s41589-026-02354-3#Sec46"
+        }
+      ],
+      "pin": false,
+      "num": 86,
+      "note": "‡ = co-corresponding"
+    },
+    {
       "id": "https://openalex.org/W7160024986",
       "doi": "10.1371/journal.pone.0362111",
       "title": "Simple and multiplexed tracking of bacterial growth in double emulsion droplets",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">86.</span>&nbsp;Somolinos Cedeño, S., Thompson, S.‡, <strong>Fordyce, P.M.</strong>‡, & Endy, D.‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">85.</span>&nbsp;Somolinos Cedeño, S., Thompson, S.‡, <strong>Fordyce, P.M.</strong>‡, & Endy, D.‡",
       "venue": "PLoS ONE",
       "year": 2026,
       "type": "article",
@@ -33,13 +67,13 @@
         }
       ],
       "pin": false,
-      "num": 86
+      "num": 85
     },
     {
       "id": "https://doi.org/10.1016/bs.mie.2026.09.054",
       "doi": "10.1016/bs.mie.2026.09.054",
       "title": "Droplet array microfluidic enzyme kinetics (DA-MEK): On-slide expression, purification, and turnover",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">85.</span>&nbsp;Lee, B., Sunden, F., &amp; <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">84.</span>&nbsp;Lee, B., Sunden, F., &amp; <strong>Fordyce, P.M.</strong>",
       "venue": "Methods in Enzymology",
       "year": 2026,
       "type": "article",
@@ -50,13 +84,13 @@
         }
       ],
       "pin": false,
-      "num": 85
+      "num": 84
     },
     {
       "id": "https://doi.org/10.20944/preprints202608.0213.v2",
       "doi": "10.20944/preprints202608.0213.v2",
       "title": "Agentic Laboratories of the Future: Towards World Models for Scientific Discovery",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">84.</span>&nbsp;Kelsey, F., Lyu, L., Li, S., Huang, S., Wu, K., Xu, S., Zheng, J., Liu, X., Liu, S., Dickerson, J., Wu, M., Barbone, G., Liu, Y., Fan, L., Zhu, Y., Davis, M., Jiang, K., Yang, S., Kuang, X., Luo, Y., Dominici, F., Curtis, C.N., Qiu, X., Abadie, A., Uhler, C., Tang, M.X., Wu, J.C., Li, J., Toettcher, J., Avalos, J.L., Rojansky, R., Zhao, H., Ioannidis, J.P.A., Rand, B.P., Lundberg, E.K., Rosen, A.S., Liu, Z., Kelley, S., Xiong, C., Engelhardt, B.E., Montine, T.J., Theodoris, C.V., Pollard, K.S., Li, F., Zhang, X., Peng, T., Basov, D., Qian, X., Xing, E., Yazdani, A., Leskovec, J., Shah, N.H., Ba, J., Cohen, D.J., Conway, J., Kang, Y., Adams, R.P., Wu, C., Atkinson, J., Mao, X., Carter, E., Zheng, C., Wang, A., Kim, C., Wen, Y., Su, Y., Sangha, H., Hong, E., Choi, A., Raina, R., Goodarzi, H., <strong>Fordyce, P.M.</strong>, Steinmetz, L., Liu, J., Yang, E., Satpathy, A.T., Chang, H.Y., Shipman, S., Yin, X., Musen, M.A., Bao, Z., Perona, P., Wu, S., Brangwynne, C.P., Le Cong, &amp; MengDi, W.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">83.</span>&nbsp;Kelsey, F., Lyu, L., Li, S., Huang, S., Wu, K., Xu, S., Zheng, J., Liu, X., Liu, S., Dickerson, J., Wu, M., Barbone, G., Liu, Y., Fan, L., Zhu, Y., Davis, M., Jiang, K., Yang, S., Kuang, X., Luo, Y., Dominici, F., Curtis, C.N., Qiu, X., Abadie, A., Uhler, C., Tang, M.X., Wu, J.C., Li, J., Toettcher, J., Avalos, J.L., Rojansky, R., Zhao, H., Ioannidis, J.P.A., Rand, B.P., Lundberg, E.K., Rosen, A.S., Liu, Z., Kelley, S., Xiong, C., Engelhardt, B.E., Montine, T.J., Theodoris, C.V., Pollard, K.S., Li, F., Zhang, X., Peng, T., Basov, D., Qian, X., Xing, E., Yazdani, A., Leskovec, J., Shah, N.H., Ba, J., Cohen, D.J., Conway, J., Kang, Y., Adams, R.P., Wu, C., Atkinson, J., Mao, X., Carter, E., Zheng, C., Wang, A., Kim, C., Wen, Y., Su, Y., Sangha, H., Hong, E., Choi, A., Raina, R., Goodarzi, H., <strong>Fordyce, P.M.</strong>, Steinmetz, L., Liu, J., Yang, E., Satpathy, A.T., Chang, H.Y., Shipman, S., Yin, X., Musen, M.A., Bao, Z., Perona, P., Wu, S., Brangwynne, C.P., Le Cong, &amp; MengDi, W.",
       "venue": "Preprints.org",
       "year": 2026,
       "type": "preprint",
@@ -67,13 +101,13 @@
         }
       ],
       "pin": false,
-      "num": 84
+      "num": 83
     },
     {
       "id": "https://doi.org/10.1177/15578666261491603",
       "doi": "10.1177/15578666261491603",
       "title": "PrimerDesigner: Designing Efficient Primers for Synthesizing Large Protein Libraries Without Cross-Hybridization",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">83.</span>&nbsp;Mandl, J., Bluestone, M., Longwell, S.A., <strong>Fordyce, P.M.</strong>, &amp; Orenstein, Y.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">82.</span>&nbsp;Mandl, J., Bluestone, M., Longwell, S.A., <strong>Fordyce, P.M.</strong>, &amp; Orenstein, Y.",
       "venue": "Journal of Computational Biology",
       "year": 2026,
       "type": "article",
@@ -88,13 +122,13 @@
         }
       ],
       "pin": false,
-      "num": 83
+      "num": 82
     },
     {
       "id": "manual:High-throughput-biochemistry-Methods-and-motivatio",
       "doi": "",
       "title": "High-throughput biochemistry: Methods and motivations for measuring equilibrium and rate constants at scale",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">82.</span>&nbsp;Almhjell, P.J., Cortez-Romero, C.R., Costello, S.M., &amp; <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">81.</span>&nbsp;Almhjell, P.J., Cortez-Romero, C.R., Costello, S.M., &amp; <strong>Fordyce, P.M.</strong>",
       "venue": "Submitted",
       "year": 2026,
       "type": "article",
@@ -105,13 +139,13 @@
         }
       ],
       "pin": false,
-      "num": 82
+      "num": 81
     },
     {
       "id": "https://openalex.org/W4406574309",
       "doi": "10.1016/j.cels.2026.101681",
       "title": "Quantifying protein unfolding kinetics with a high-throughput microfluidic platform",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">81.</span>&nbsp;Atsavapranee, B.*, Sunden, F.*, Herschlag, D., <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">80.</span>&nbsp;Atsavapranee, B.*, Sunden, F.*, Herschlag, D., <strong>Fordyce, P.M.</strong>",
       "venue": "Cell Systems",
       "year": 2026,
       "type": "article",
@@ -138,13 +172,13 @@
         }
       ],
       "pin": false,
-      "num": 81
+      "num": 80
     },
     {
       "id": "https://openalex.org/W4415173672",
       "doi": "10.1039/d5lc00959f",
       "title": "Large field of view fluorescence imaging of microfluidic devices with a tandem-lens macroscope",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">80.</span>&nbsp;Mokhtari, D.A.‡, Lashkaripour, A., <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">79.</span>&nbsp;Mokhtari, D.A.‡, Lashkaripour, A., <strong>Fordyce, P.M.</strong>‡",
       "venue": "Lab on a Chip",
       "year": 2026,
       "type": "article",
@@ -171,13 +205,13 @@
         }
       ],
       "pin": false,
-      "num": 80
+      "num": 79
     },
     {
       "id": "https://openalex.org/W4415454705",
       "doi": "10.1038/s41467-026-75463-1",
       "title": "ADAPT-M: a workflow for rapid, quantitative in vitro measurements of enriched protein libraries",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">79.</span>&nbsp;Perez, C.P.*, DelRosso, N.V.*, Noland, C.L., Parekh, U., Choe, C.A., Eguchi, R.R., Wen, Q., <strong>Fordyce, P.M.</strong>‡, & Huang, P.S.‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">78.</span>&nbsp;Perez, C.P.*, DelRosso, N.V.*, Noland, C.L., Parekh, U., Choe, C.A., Eguchi, R.R., Wen, Q., <strong>Fordyce, P.M.</strong>‡, & Huang, P.S.‡",
       "venue": "Nature Communications",
       "year": 2026,
       "type": "article",
@@ -200,13 +234,13 @@
         }
       ],
       "pin": false,
-      "num": 79
+      "num": 78
     },
     {
       "id": "https://openalex.org/W7162864844",
       "doi": "10.64898/2026.05.28.728566",
       "title": "Amplicon/Protein Bead Display enables quantitative in vitro biochemistry at scale",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">78.</span>&nbsp;Passow, D., Gupta, A., Thompson, S., Kundaje, A.B., <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">77.</span>&nbsp;Passow, D., Gupta, A., Thompson, S., Kundaje, A.B., <strong>Fordyce, P.M.</strong>",
       "venue": "bioRxiv",
       "year": 2026,
       "type": "preprint",
@@ -221,13 +255,13 @@
         }
       ],
       "pin": false,
-      "num": 78
+      "num": 77
     },
     {
       "id": "https://openalex.org/W7131647850",
       "doi": "10.64898/2026.02.24.707783",
       "title": "Engineering the mechanosensitivity of single DNA molecules via high-throughput microfluidic force spectroscopy",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">77.</span>&nbsp;DeJong, M.P., Bian, Y., Ortiz-Cardenas, J., Figueroa, B., Pant, A., Posadas-Barrera, E., Brixi, L., Bauer, M.S., Dunn, A.R.‡, & <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">76.</span>&nbsp;DeJong, M.P., Bian, Y., Ortiz-Cardenas, J., Figueroa, B., Pant, A., Posadas-Barrera, E., Brixi, L., Bauer, M.S., Dunn, A.R.‡, & <strong>Fordyce, P.M.</strong>‡",
       "venue": "bioRxiv",
       "year": 2026,
       "type": "preprint",
@@ -246,13 +280,13 @@
         }
       ],
       "pin": false,
-      "num": 77
+      "num": 76
     },
     {
       "id": "https://openalex.org/W7140170746",
       "doi": "10.64898/2026.03.21.713420",
       "title": "FoTO1 orchestrates Taxol biosynthesis through catalytic and non-catalytic mechanisms",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">76.</span>&nbsp;Wick, C., Somani, A., Liu, J.C., Karunadasa, S.S., Xu, S., <strong>Fordyce, P.M.</strong>, McClune, C.J., Sattely, E.S.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">75.</span>&nbsp;Wick, C., Somani, A., Liu, J.C., Karunadasa, S.S., Xu, S., <strong>Fordyce, P.M.</strong>, McClune, C.J., Sattely, E.S.",
       "venue": "bioRxiv",
       "year": 2026,
       "type": "preprint",
@@ -267,13 +301,13 @@
         }
       ],
       "pin": false,
-      "num": 76
+      "num": 75
     },
     {
       "id": "https://openalex.org/W7147165985",
       "doi": "10.64898/2026.03.30.715055",
       "title": "High-throughput biochemical phenotyping of SHP2 variants reveals the molecular basis of diseases and allosteric drug inhibition",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">75.</span>&nbsp;Lee, A.A., Mokhtari, D.A., Egan, E.D., Blacklow, S.C., Herschlag, D.‡, & <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">74.</span>&nbsp;Lee, A.A., Mokhtari, D.A., Egan, E.D., Blacklow, S.C., Herschlag, D.‡, & <strong>Fordyce, P.M.</strong>‡",
       "venue": "bioRxiv",
       "year": 2026,
       "type": "preprint",
@@ -288,13 +322,13 @@
         }
       ],
       "pin": false,
-      "num": 75
+      "num": 74
     },
     {
       "id": "https://openalex.org/W7118380626",
       "doi": "10.1038/s41586-025-09948-2",
       "title": "Soft photonic skins with dynamic texture and colour control",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">74.</span>&nbsp;Doshi, S.‡, Güsken, N.A., Dijk, G., Carlström, J., Ortiz-Cárdenas, J.E., Suzuki, P., Li, B., <strong>Fordyce, P.M.</strong>, Salleo, A., Melosh, N.A., Brongersma, M.L.‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">73.</span>&nbsp;Doshi, S.‡, Güsken, N.A., Dijk, G., Carlström, J., Ortiz-Cárdenas, J.E., Suzuki, P., Li, B., <strong>Fordyce, P.M.</strong>, Salleo, A., Melosh, N.A., Brongersma, M.L.‡",
       "venue": "Nature",
       "year": 2026,
       "type": "article",
@@ -309,12 +343,12 @@
         }
       ],
       "pin": false,
-      "num": 74
+      "num": 73
     },
     {
       "doi": "10.48550/arxiv.2606.30915",
       "title": "Spectral DiffuserScope: a compact snapshot hyperspectral microscope",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">73.</span>&nbsp;Aggarwal, N.*, Markley, E.*, Lee, K.C., Lee, S.A., Bae, J., Baek, N., Park, W., Cho, M.S., Lim, Y., <strong>Fordyce, P.</strong>, Eberly, S., Sohn, L.L., Houck, W.D., Monakhova, K., &amp; Waller, L.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">72.</span>&nbsp;Aggarwal, N.*, Markley, E.*, Lee, K.C., Lee, S.A., Bae, J., Baek, N., Park, W., Cho, M.S., Lim, Y., <strong>Fordyce, P.</strong>, Eberly, S., Sohn, L.L., Houck, W.D., Monakhova, K., &amp; Waller, L.",
       "venue": "arXiv",
       "year": 2026,
       "type": "preprint",
@@ -330,13 +364,13 @@
       ],
       "id": "10.48550/arxiv.2606.30915",
       "pin": false,
-      "num": 73
+      "num": 72
     },
     {
       "id": "https://openalex.org/W7123337390",
       "doi": "10.64898/2026.01.12.699065",
       "title": "uSort-M: Scalable isolation of user-defined sequences from diverse pooled libraries",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">72.</span>&nbsp;Olivas, M.B.*, Almhjell, P.J.*, Petersen, L.K., Shanahan, J.D., <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">71.</span>&nbsp;Olivas, M.B.*, Almhjell, P.J.*, Petersen, L.K., Shanahan, J.D., <strong>Fordyce, P.M.</strong>",
       "venue": "bioRxiv",
       "year": 2026,
       "type": "preprint",
@@ -351,13 +385,13 @@
         }
       ],
       "pin": false,
-      "num": 72
+      "num": 71
     },
     {
       "id": "https://openalex.org/W7116958310",
       "doi": "10.3390/ijms27010156",
       "title": "Functional Characterization of Glucokinase Variants to Aid Clinical Interpretation of Monogenic Diabetes",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">71.</span>&nbsp;Rajesh, V., Ibarra, D.E., Yang, J., Zhang, H., Barrett, A., Kaplan, E.L., Kumthekar, A., Sunden, F., SUN, H., Addala, A., Misakian, A.L., Letourneau, L.R., Jodarski, C., Maloney, K.A., Saint‐Martin, C., <strong>Fordyce, P.M.</strong>, Pollin, T.I., Gloyn, A.L.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">70.</span>&nbsp;Rajesh, V., Ibarra, D.E., Yang, J., Zhang, H., Barrett, A., Kaplan, E.L., Kumthekar, A., Sunden, F., SUN, H., Addala, A., Misakian, A.L., Letourneau, L.R., Jodarski, C., Maloney, K.A., Saint‐Martin, C., <strong>Fordyce, P.M.</strong>, Pollin, T.I., Gloyn, A.L.",
       "venue": "International Journal of Molecular Sciences",
       "year": 2025,
       "type": "article",
@@ -372,13 +406,13 @@
         }
       ],
       "pin": false,
-      "num": 71
+      "num": 70
     },
     {
       "id": "https://openalex.org/W4409496840",
       "doi": "10.1021/acs.analchem.5c00333",
       "title": "Hydrophilic/Omniphobic Droplet Arrays for High-throughput and Quantitative Enzymology",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">70.</span>&nbsp;Lee, B., Sunden, F., Miller, M.S., Pak, B., Krebber, A., Lutz, S., <strong>Fordyce, P.M.</strong>",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">69.</span>&nbsp;Lee, B., Sunden, F., Miller, M.S., Pak, B., Krebber, A., Lutz, S., <strong>Fordyce, P.M.</strong>",
       "venue": "Analytical Chemistry",
       "year": 2025,
       "type": "article",
@@ -401,13 +435,13 @@
         }
       ],
       "pin": false,
-      "num": 70
+      "num": 69
     },
     {
       "id": "https://openalex.org/W4416584834",
       "doi": "10.1073/pnas.2509652122",
       "title": "Acoustic printing of conductive polymers",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">69.</span>&nbsp;Trepka, E.B.*, Cooper, L.*, Brinson, K.*, Thompson, S., Malinao, M.G., Rommelfanger, N.J., <strong>Fordyce, P.M.</strong>, Hong, G.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">68.</span>&nbsp;Trepka, E.B.*, Cooper, L.*, Brinson, K.*, Thompson, S., Malinao, M.G., Rommelfanger, N.J., <strong>Fordyce, P.M.</strong>, Hong, G.",
       "venue": "Proceedings of the National Academy of Sciences",
       "year": 2025,
       "type": "article",
@@ -426,13 +460,13 @@
         }
       ],
       "pin": false,
-      "num": 69
+      "num": 68
     },
     {
       "id": "https://openalex.org/W4411936964",
       "doi": "10.1021/acs.analchem.5c01536",
       "title": "Continuous FACS Sorting of Double Emulsion Picoreactors with a 3D-Printed Vertical Mixer",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">68.</span>&nbsp;Yang, Z.*‡, Thompson, S.*‡, Zhang, Y., Rutten, I., Van Duyse, J., Van Isterdael, G., Nichols, L., Lammertyn, J., Soh, H.T., & <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">67.</span>&nbsp;Yang, Z.*‡, Thompson, S.*‡, Zhang, Y., Rutten, I., Van Duyse, J., Van Isterdael, G., Nichols, L., Lammertyn, J., Soh, H.T., & <strong>Fordyce, P.M.</strong>‡",
       "venue": "Analytical Chemistry",
       "year": 2025,
       "type": "article",
@@ -455,13 +489,13 @@
         }
       ],
       "pin": false,
-      "num": 68
+      "num": 67
     },
     {
       "id": "https://openalex.org/W4411206238",
       "doi": "10.1038/s41586-025-09090-z",
       "title": "Discovery of FoTO1 and Taxol genes enables biosynthesis of baccatin III",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">67.</span>&nbsp;McClune, C.J.*, Liu, J.C.*, Wick, C., Peña, R.D.L., Lange, B.M., <strong>Fordyce, P.M.</strong>, Sattely, E.S.",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">66.</span>&nbsp;McClune, C.J.*, Liu, J.C.*, Wick, C., Peña, R.D.L., Lange, B.M., <strong>Fordyce, P.M.</strong>, Sattely, E.S.",
       "venue": "Nature",
       "year": 2025,
       "type": "article",
@@ -484,13 +518,13 @@
         }
       ],
       "pin": false,
-      "num": 67
+      "num": 66
     },
     {
       "id": "https://openalex.org/W4406319918",
       "doi": "10.1038/s41467-024-55672-2",
       "title": "Mutations to transcription factor MAX allosterically increase DNA selectivity by altering folding and binding pathways",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">66.</span>&nbsp;Hastings, R.*, Aditham, A.*, DelRosso, N., Suzuki, P., & <strong>Fordyce, P.</strong>M",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">65.</span>&nbsp;Hastings, R.*, Aditham, A.*, DelRosso, N., Suzuki, P., & <strong>Fordyce, P.</strong>M",
       "venue": "Nature Communications",
       "year": 2025,
       "type": "article",
@@ -513,13 +547,13 @@
         }
       ],
       "pin": false,
-      "num": 66
+      "num": 65
     },
     {
       "id": "https://openalex.org/W4390509294",
       "doi": "10.1038/s41467-023-44068-3",
       "title": "Design automation of microfluidic single and double emulsion droplets with machine learning",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">65.</span>&nbsp;Lashkaripour, A.‡, McIntyre, D.P., Calhoun, S.G.K., Krauth, K., Densmore, D.M., & <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">64.</span>&nbsp;Lashkaripour, A.‡, McIntyre, D.P., Calhoun, S.G.K., Krauth, K., Densmore, D.M., & <strong>Fordyce, P.M.</strong>‡",
       "venue": "Nature Communications",
       "year": 2024,
       "type": "article",
@@ -546,13 +580,13 @@
         }
       ],
       "pin": false,
-      "num": 65
+      "num": 64
     },
     {
       "id": "https://openalex.org/W4405025572",
       "doi": "10.1002/admi.202400403",
       "title": "FACS‐Sortable Triple Emulsion Picoreactors for Screening Reactions in Biphasic Environments",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">64.</span>&nbsp;Thompson, S.‡, Zhang, Y.*, Yang, Z.*, Nichols, L.A.*, & <strong>Fordyce, P.M.</strong>‡",
+      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">63.</span>&nbsp;Thompson, S.‡, Zhang, Y.*, Yang, Z.*, Nichols, L.A.*, & <strong>Fordyce, P.M.</strong>‡",
       "venue": "Advanced Materials Interfaces",
       "year": 2024,
       "type": "article",
@@ -572,27 +606,6 @@
         {
           "label": "OSF data",
           "url": "https://osf.io/gbq5r/"
-        }
-      ],
-      "pin": false,
-      "num": 64
-    },
-    {
-      "id": "https://openalex.org/W4401898591",
-      "doi": "10.1101/2024.08.19.608698",
-      "title": "High-throughput affinity measurements of direct interactions between activation domains and co-activators",
-      "authors_html": "<span class=\"fl-num\" style=\"color:#777;font-variant-numeric:tabular-nums\">63.</span>&nbsp;DelRosso, N.*, Suzuki, P.H.*, Griffith, D., Lotthammer, J.M., Novak, B., Kocalar, S., Sheth, M.U., Holehouse, A.S., Bintu, L.‡, & <strong>Fordyce, P.M.</strong>‡",
-      "venue": "bioRxiv",
-      "year": 2024,
-      "type": "preprint",
-      "links": [
-        {
-          "label": "web",
-          "url": "https://doi.org/10.1101/2024.08.19.608698"
-        },
-        {
-          "label": "PDF",
-          "url": "https://www.fordycelab.com/s/20240819608698v1full.pdf"
         }
       ],
       "pin": false,

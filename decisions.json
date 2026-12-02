@@ -148,5 +148,14 @@
     "ts": "2026-12-02T13:41:37.105004",
     "website_applied": "Wed Dec 2, 1:41 PM",
     "portal_started": "Wed Dec 2, 1:41 PM"
+  },
+  "10.1038/s41589-026-02354-3": {
+    "website": true,
+    "portal": true,
+    "repo_url": "https://www.nature.com/articles/s41589-026-02354-3#Sec46",
+    "html_override": null,
+    "ts": "2026-12-02T13:42:42.341060",
+    "website_applied": "Wed Dec 2, 1:42 PM",
+    "portal_started": "Wed Dec 2, 1:42 PM"
   }
 }
