@@ -32,7 +32,20 @@ TYPE_LABELS = [  # display order + labels (mirrors the current page)
     ("fraction_native", "Fraction native", "#8b5cf6"),
     ("DG_native", "Folding stability (&Delta;<i>G</i><sub>native</sub>)", "#a16207"),
     ("k_unfold", "Unfolding rate (<i>k</i><sub>unfold</sub>)", "#be185d"),
+    ("rupture_force", "Rupture force (single molecule)", "#0ea5e9"),
+    ("rupture_time", "Rupture time (single molecule)", "#84cc16"),
+    ("bond_lifetime", "Bond lifetime / distance to transition state", "#f43f5e"),
+    ("fraction_bound", "Fraction bound", "#6366f1"),
 ]
+# measurement types folded into one legend entry (the row-level type is unchanged in data.json)
+TYPE_GROUP = {"bond_lifetime_pbcorr": "bond_lifetime", "distance_to_TS": "bond_lifetime"}
+
+
+def type_group(mt):
+    for stem in ("rupture_force", "rupture_time"):
+        if mt.startswith(stem):
+            return stem
+    return TYPE_GROUP.get(mt, mt)
 EXTRA_COLORS = ["#0ea5e9", "#84cc16", "#f43f5e", "#6366f1", "#14b8a6", "#d946ef"]
 
 TECH_DESC = {
@@ -42,6 +55,7 @@ TECH_DESC = {
     "BET-seq": "Binding Energy Topography by sequencing &mdash; comprehensive TF-DNA binding energy landscapes for all flanking sequences",
     "SPARKfold": "Simultaneous Protein Analysis via Rate of unfolding and Kinetics &mdash; on-chip native proteolysis for 1000+ variants",
     "MITOMI": "Mechanically Induced Trapping Of Molecular Interactions &mdash; microfluidic TF-DNA binding affinities",
+    "sequence-multiplexed force spectroscopy": "Microfluidic single-molecule force spectroscopy &mdash; rupture forces, rupture times, and bond lifetimes for sequence-multiplexed DNA duplex libraries",
 }
 TYPE_HTML = {"Kd": "<i>K</i><sub>d</sub>", "DDG": "&Delta;&Delta;<i>G</i>", "kcat/KM": "<i>k</i><sub>cat</sub>/<i>K</i><sub>M</sub>",
              "Ki": "<i>K</i><sub>i</sub>", "kcat": "<i>k</i><sub>cat</sub>", "KM": "<i>K</i><sub>M</sub>", "koff": "<i>k</i><sub>off</sub>",
@@ -78,7 +92,7 @@ def compute(rows, paper_meta):
     by_type = collections.Counter()
     for r in rows:
         mt = r.get("mt", "")
-        by_type["koff/kon" if mt in ("koff", "kon") else mt] += 1
+        by_type["koff/kon" if mt in ("koff", "kon") else type_group(mt)] += 1
     for k, v in BETSEQ["rows_per_type"].items():
         by_type[k] += v
     total = len(rows) + sum(BETSEQ["rows_per_type"].values())
@@ -131,7 +145,7 @@ def compute(rows, paper_meta):
         cnt = per_paper[p] + (sum(BETSEQ["rows_per_type"].values()) if p == BETSEQ["study"] else 0)
         papers.append({"p": p, "year": int(meta.get("year") or year or 0), "title": meta.get("title") or title,
                        "journal": meta.get("journal") or venue, "badge": meta.get("badge") or "{:,} measurements".format(cnt),
-                       "desc": meta.get("desc") or "", "count": cnt})
+                       "desc": meta.get("desc") or "", "count": cnt, "doi": meta.get("doi") or ""})
     papers.sort(key=lambda x: (-x["year"], x["title"]))
 
     if total >= 1e6:
