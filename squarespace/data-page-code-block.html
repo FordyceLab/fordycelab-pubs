@@ -279,7 +279,7 @@
 
     <div class="fdp-counters">
       <div class="fdp-counter">
-        <div class="fdp-counter-value" data-key="total" data-target="4218996">0</div>
+        <div class="fdp-counter-value" data-key="total" data-target="4219565">0</div>
         <div class="fdp-counter-label">Measurements</div>
       </div>
       <div class="fdp-counter">
@@ -330,7 +330,7 @@
     <div class="fdp-download-grid">
       <a class="fdp-download-btn" id="fdp-dl-master" href="#" onclick="downloadMasterCSV(event)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Master CSV <span class="fdp-download-size" id="fdp-master-size">(24,692 rows &middot; ~5 MB)</span>
+        Master CSV <span class="fdp-download-size" id="fdp-master-size">(25,261 rows &middot; ~6 MB)</span>
       </a>
       <a class="fdp-download-btn" href="https://fordycelab.github.io/data-portal/Le2018_BETseq_part1_Cbf1.csv.gz" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -361,17 +361,17 @@
   var STATS_URL = 'https://fordycelab.github.io/data-portal/stats.json';
 
   var FALLBACK = {
-    total: 4218996, total_label: "4.2M+", studies: 14, protein_systems: 19, technologies: 7, rows_in_master_csv: 24692,
+    total: 4219565, total_label: "4.2M+", studies: 14, protein_systems: 19, technologies: 7, rows_in_master_csv: 25261,
     by_type: [
-      {"plain": "Kd", "label": "Dissociation constant (<i>K</i><sub>d</sub>)", "count": 2103295, "color": "#2563eb"},
-      {"plain": "DDG", "label": "Relative binding energy (&Delta;&Delta;<i>G</i>)", "count": 2101772, "color": "#7c3aed"},
+      {"plain": "Kd", "label": "Dissociation constant (<i>K</i><sub>d</sub>)", "count": 2103469, "color": "#2563eb"},
+      {"plain": "DDG", "label": "Relative binding energy (&Delta;&Delta;<i>G</i>)", "count": 2101558, "color": "#7c3aed"},
       {"plain": "kcat/KM", "label": "Catalytic efficiency (<i>k</i><sub>cat</sub>/<i>K</i><sub>M</sub>)", "count": 3870, "color": "#059669"},
       {"plain": "Ki", "label": "Inhibition constant (<i>K</i><sub>i</sub>)", "count": 3059, "color": "#dc2626"},
       {"plain": "IC50", "label": "Half-maximal inhibition (IC<sub>50</sub>)", "count": 1956, "color": "#f59e0b"},
       {"plain": "kcat", "label": "Turnover number (<i>k</i><sub>cat</sub>)", "count": 1059, "color": "#0891b2"},
       {"plain": "KM", "label": "Michaelis constant (<i>K</i><sub>M</sub>)", "count": 1059, "color": "#ca8a04"},
       {"plain": "fraction_active", "label": "Fraction active", "count": 1202, "color": "#64748b"},
-      {"plain": "koff/kon", "label": "Kinetic rates (<i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>)", "count": 411, "color": "#ea580c"},
+      {"plain": "koff/kon", "label": "Kinetic rates (<i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>)", "count": 1020, "color": "#ea580c"},
       {"plain": "EC50", "label": "Half-maximal effect (EC<sub>50</sub>)", "count": 189, "color": "#10b981"},
       {"plain": "fraction_native", "label": "Fraction native", "count": 188, "color": "#8b5cf6"},
       {"plain": "DG_native", "label": "Folding stability (&Delta;<i>G</i><sub>native</sub>)", "count": 314, "color": "#a16207"},
@@ -383,7 +383,7 @@
     ],
     by_technology: [
       {"name": "HT-MEK", "desc": "High-Throughput Microfluidic Enzyme Kinetics &mdash; thousands of Michaelis-Menten curves in parallel on a single chip", "count": 12670, "proteins": 2, "papers": 4, "types": "<i>k</i><sub>cat</sub>, <i>K</i><sub>M</sub>, <i>k</i><sub>cat</sub>/<i>K</i><sub>M</sub>, <i>K</i><sub>i</sub>, fraction active, EC<sub>50</sub>, &Delta;<i>G</i><sub>native</sub>, fraction native, IC<sub>50</sub>"},
-      {"name": "STAMMP / STAMMPPING", "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding", "count": 9795, "proteins": 10, "papers": 4, "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>"},
+      {"name": "STAMMP / STAMMPPING", "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding", "count": 10364, "proteins": 10, "papers": 4, "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>"},
       {"name": "MRBLE-pep", "desc": "Microspheres with Ratiometric Barcode Lanthanide Encoding + peptides &mdash; multiplexed protein-peptide binding", "count": 707, "proteins": 3, "papers": 3, "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>"},
       {"name": "BET-seq", "desc": "Binding Energy Topography by sequencing &mdash; comprehensive TF-DNA binding energy landscapes for all flanking sequences", "count": 4194306, "proteins": 2, "papers": 1, "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>"},
       {"name": "SPARKfold", "desc": "Simultaneous Protein Analysis via Rate of unfolding and Kinetics &mdash; on-chip native proteolysis for 1000+ variants", "count": 30, "proteins": 1, "papers": 1, "types": "<i>k</i><sub>unfold</sub>"},
@@ -395,8 +395,8 @@
       {"year": 2026, "title": "DeJong et al.", "journal": "bioRxiv", "badge": "834 rupture force/time, ΔG & binding measurements", "desc": "Single-molecule rupture force, rupture time, bond lifetime, Bell-model and hybridization free energies for sequence-multiplexed DNA duplex libraries, plus EcoRI binding occupancy and stabilization free energies for mismatched EcoRI sites, from microfluidic force spectroscopy", "doi": "10.64898/2026.02.24.707783"},
       {"year": 2026, "title": "DelRosso &amp; Suzuki et al.", "journal": "Nature Chemical Biology", "badge": "1,755 <i>K</i><sub>d</sub>", "desc": "Transcriptional effector domain binding via STAMMPPING", "doi": "10.1038/s41589-026-02354-3"},
       {"year": 2026, "title": "Lee et al.", "journal": "bioRxiv", "badge": "3,335 kinetics/stability/IC<sub>50</sub>", "desc": "HT-MEK biochemical phenotyping of 190 clinical SHP2 variants; 3 allosteric inhibitors", "doi": "10.64898/2026.03.30.715055"},
+      {"year": 2025, "title": "Hastings*, Aditham* et al.", "journal": "Nature Communications", "badge": "4,049 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>/<i>k</i><sub>on</sub>", "desc": "MAX-DNA binding: <i>K</i><sub>d</sub> and &Delta;&Delta;<i>G</i> for 236 MAX variants across 6 E-box motifs; <i>k</i><sub>off</sub> and inferred <i>k</i><sub>on</sub> for MAX and Pho4 variants (k-STAMMP)", "doi": "10.1038/s41467-024-55672-2"},
       {"year": 2025, "title": "Lee et al.", "journal": "Analytical Chemistry", "badge": "123 kinetics", "desc": "DA-MEK: PafA enzyme kinetics across platforms", "doi": "10.1021/acs.analchem.5c00333"},
-      {"year": 2024, "title": "Hastings et al.", "journal": "bioRxiv", "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>", "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants", "doi": "10.1101/2023.11.13.566946"},
       {"year": 2023, "title": "Hein et al.", "journal": "Molecular Systems Biology", "badge": "160 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>", "desc": "PP1-RVxF peptide binding via MRBLE-pep", "doi": "10.15252/msb.202311782"},
       {"year": 2023, "title": "Horton et al.", "journal": "Science", "badge": "1,374 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/kinetics", "desc": "Pho4-DNA binding affinity and kinetics landscape", "doi": "10.1126/science.add1250"},
       {"year": 2023, "title": "Markin et al.", "journal": "PNAS", "badge": "2,057 <i>K</i><sub>i</sub>", "desc": "PafA inhibition constants (vanadate &amp; tungstate)", "doi": "10.1073/pnas.2219074120"},

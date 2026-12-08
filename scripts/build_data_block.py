@@ -1,3 +1,5 @@
+"""Refresh the Data page Code block (squarespace/data-page-code-block.html): fallback numbers and citations from stats.json.
+   build_data_block.py <block.html> <stats.json> <out.html>   (idempotent)"""
 import json, re, sys
 src, stats_path, out = sys.argv[1:4]
 t = open(src, encoding="utf8").read()
@@ -18,11 +20,13 @@ def js(o, ind=4):
     return "\n".join(lines)
 a = t.index("  var FALLBACK = {"); b = t.index("  // ===== Animated Counters")
 t = t[:a] + js(fb) + "\n\n" + t[b:]
-t = t.replace("(the numbers as of Sep 2026)", "(the numbers as of %s)" % S["updated"])
+t = re.sub(r"\(the numbers as of [^)]*\)", "(the numbers as of %s)" % S["updated"], t)
 old = "<div class=\"fdp-paper-title\">${paper.title} &mdash;<em>${paper.journal}</em><span class=\"fdp-paper-badge\">${paper.badge}</span></div>"
-assert t.count(old) == 1
 new = "<div class=\"fdp-paper-title\">${paper.title} &mdash;<em>${paper.doi ? '<a href=\"https://doi.org/' + paper.doi + '\" target=\"_blank\" rel=\"noopener\">' + paper.journal + '</a>' : paper.journal}</em><span class=\"fdp-paper-badge\">${paper.badge}</span></div>"
-t = t.replace(old, new)
+if old in t:
+    assert t.count(old) == 1
+    t = t.replace(old, new)
+assert t.count(new) == 1
 for key in ("total", "studies", "protein_systems", "technologies"):
     t, n = re.subn(r'(data-key="%s" data-target=")\d+(")' % key, lambda m: m.group(1) + str(S[key]) + m.group(2), t)
     assert n == 1
